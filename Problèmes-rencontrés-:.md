@@ -7,3 +7,11 @@ Lors du passage de la maquette à la version web, j'ai rencontré mon premier pr
 
 ## Problèmes liés à la navbar.
 test
+
+
+## Problèmes liés aux images dans les articles.
+
+Un problème rencontré lors de la création de posts/show étant qu'il était impossible de pouvoir placer un élément en tête de page possédant comme propriété `position: absolute`.
+Car tous les containers postés en dessous ne pouvaient pas s'imbriquer en dessous du container possédant l'img en `position: absolute;`.
+Ils ( les containers ) se glissaient tous en dessous du container de l'image et ayant auparavant utilisé la `class card` sur l'index des articles l'idée de l'utiliser aussi sur posts/show fut la meilleure idée et la plus optimale. 
+
