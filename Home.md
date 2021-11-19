@@ -13,3 +13,7 @@ Une maquette est crée à partir de Figma > [maquette figma](https://www.figma.c
 ## Création de la page Home
 
 [Home page ](https://github.com/MezianeS/Project-V/wiki/Home-Avengers)
+
+## Création de la page POSTS
+
+[Posts](https://github.com/MezianeS/Project-V/wiki/Posts#%C3%89criture-de-la-page-posts)
