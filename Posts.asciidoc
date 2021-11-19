@@ -1,9 +1,9 @@
 ## Écriture de la page posts.
 
-Celle ci comporte l'ensemble des articles crées. 
+Celle ci comporte l'ensemble des articles crées.
 La page est découpé en trois partis.
--- Le bouton retour et le titre de la page.
--- Les articles 
+>  Le bouton retour et le titre de la page.
+>  Les articles 
 Les articles sont listés par date et comporte un minimum d'informations comme l'image et le titre. 
 
 -- Un menu à l'horizontal en bas de page.
